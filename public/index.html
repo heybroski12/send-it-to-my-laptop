@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send It to My Laptop</title>
+<link rel="stylesheet" href="/style.css">
+<header><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#123c34"/><path d="M8 20L23 10L18 26L15 19Z" stroke="#acffd6" fill="#acffd6" stroke-linejoin="round" stroke-width="3"/></svg>Send It to My Laptop</header>
+<main>
+<section id="home" hidden>
+<svg class="art" viewBox="0 0 420 188" fill="none" stroke="#123c34" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<ellipse cx="215" cy="164" rx="173" ry="11" fill="#c9e8da" stroke="none"/>
+<path d="M99 92Q194 -27 296 82" stroke-dasharray="3 10" stroke-width="3"/>
+<g transform="rotate(-10 83 105)">
+<rect x="49" y="43" width="70" height="122" rx="13" fill="#123c34"/>
+<rect x="44" y="40" width="70" height="122" rx="13" fill="#fff"/>
+<path d="M70 49h18M72 152h14"/>
+<rect x="55" y="74" width="48" height="49" rx="5" fill="#a0f5c9"/>
+<circle cx="69" cy="87" r="4" fill="#123c34"/>
+<path d="M56 113l13-12 8 7 13-16 12 15v12H56" fill="#16865f" stroke="none"/>
+</g>
+<g transform="rotate(12 197 39)">
+<path d="M174 10h30l15 15v41h-45z" fill="#ff986b"/><path d="M204 10v16h15M186 40h20m-20 11h13" stroke-width="3"/>
+</g>
+<rect x="224" y="54" width="149" height="101" rx="9" fill="#fff"/>
+<path d="M234 65h129v79H234z" fill="#a0f5c9"/>
+<path d="M206 153h185l-10 11H216z" fill="white"/>
+<path d="M282 105l12 12 22-25" stroke-width="7"/>
+<path d="M27 65l-9-5m17-9-4-10m345-8 6-10m5 21 11-4M152 123v16m-8-8h16"/>
+</svg>
+<h1>From phone to laptop</h1>
+<p>Scan a QR code with your phone to send a file to this laptop. No sign-in or app needed.</p>
+<button id="start">Receive a file <span aria-hidden="true">↓</span></button>
+<small>One file · Up to 25 MB · 10-minute session</small>
+</section>
+<section id="receiver" hidden>
+<h1 id="status" aria-live="polite">Waiting for your phone</h1>
+<div id="waiting">
+<p>Scan with your phone’s camera.</p>
+<img id="qr" alt="Upload QR code">
+<a id="link">Open upload page</a>
+</div>
+<div id="ready" hidden><p id="details"></p><a class="button" id="download">Download</a></div>
+<small>Session expires 10 minutes after creation.</small>
+<button class="plain" id="clear">Clear transfer</button>
+</section>
+<section id="sender" hidden>
+<h1>Send a file</h1>
+<p>Choose one photo or file up to 25 MB.</p>
+<label id="picker"><input type="file" id="file"><strong id="choice">＋ Choose a file</strong></label>
+<progress max="100" value="0" hidden></progress>
+<button id="send" disabled>Send to laptop</button>
+</section>
+<section id="message" hidden><h1></h1><p></p><a class="button" href="/" hidden>Receive another file</a></section>
+<p role="alert"></p>
+</main>
+<script src="/app.js"></script>
+</html>
